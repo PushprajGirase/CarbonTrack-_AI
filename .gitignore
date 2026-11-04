@@ -1,0 +1,93 @@
+# ══════════════════════════════════════════════════════════════════════
+# CarbonTrack AI — .gitignore
+# ══════════════════════════════════════════════════════════════════════
+
+# ── Python ───────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# Virtual Environments
+venv/
+env/
+.env/
+.venv/
+ENV/
+
+# Distribution / Packaging
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+
+# Pytest / Testing
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+
+# MyPy / Type checkers
+.mypy_cache/
+.dmypy.json
+
+# ── Database ─────────────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+carbon_credit.db
+
+# ── Environment Variables / Secrets ──────────────────────────────────
+.env
+.env.local
+.env.*.local
+.env.production
+.env.development
+*.secret
+secrets.json
+
+# ── Node / Frontend ──────────────────────────────────────────────────
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm
+
+# Vite Build Output
+dist/
+dist-ssr/
+
+# ── IDE / Editor ─────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*.swo
+
+# ── OS Generated ─────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# ── Logs ─────────────────────────────────────────────────────────────
+*.log
+logs/
+*.log.*
+
+# ── Miscellaneous ────────────────────────────────────────────────────
+*.bak
+*.tmp
+*.temp
+.cache/
+
