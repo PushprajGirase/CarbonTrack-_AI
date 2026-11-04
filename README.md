@@ -313,7 +313,7 @@ npm install
 npm run dev
 ```
 
-> ✅ Frontend is live at http://localhost:5173/
+> ✅ Frontend is live at -  http://localhost:5173/
 
 ---
 
