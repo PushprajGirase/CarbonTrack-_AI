@@ -13,8 +13,6 @@
 
 > *"Empowering every individual to become a climate hero by turning their daily eco-friendly actions into real, tradable assets."*
 
-🏆 **National Hackathon Winning Solution** | SDG 13 · SDG 7 · SDG 12
-
 </div>
 
 ---
