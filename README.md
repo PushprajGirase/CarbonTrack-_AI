@@ -13,6 +13,10 @@
 
 > *"Empowering every individual to become a climate hero by turning their daily eco-friendly actions into real, tradable assets."*
 
+<<<<<<< Updated upstream
+=======
+
+>>>>>>> Stashed changes
 </div>
 
 ---
@@ -440,7 +444,11 @@ CarbonTrack AI demonstrates that **grassroots climate action can be monetized, v
 | 🎓 **Institution** | Institude Management Research and Development  |
 | 📧 **Email** | pushprajgirase489@gmail.com|
 | 💼 **LinkedIn** | https://www.linkedin.com/in/pushpraj-girase/ |
+<<<<<<< Updated upstream
 | 🐙 **GitHub** | https://github.com/PushprajGirase/CarbonTrack-_AI.git |
+=======
+| 🐙 **GitHub** |  https://github.com/PushprajGirase/CarbonTrack-_AI.git|
+>>>>>>> Stashed changes
 
 </div>
 
