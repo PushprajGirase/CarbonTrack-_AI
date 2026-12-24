@@ -13,10 +13,6 @@
 
 > *"Empowering every individual to become a climate hero by turning their daily eco-friendly actions into real, tradable assets."*
 
-<<<<<<< Updated upstream
-=======
-
->>>>>>> Stashed changes
 </div>
 
 ---
