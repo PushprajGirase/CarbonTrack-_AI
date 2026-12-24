@@ -13,8 +13,6 @@
 
 > *"Empowering every individual to become a climate hero by turning their daily eco-friendly actions into real, tradable assets."*
 
-🏆 **National Hackathon Winning Solution** | SDG 13 · SDG 7 · SDG 12
-
 </div>
 
 ---
@@ -313,7 +311,7 @@ npm install
 npm run dev
 ```
 
-> ✅ Frontend is live at http://localhost:5173/
+> ✅ Frontend is live at -  http://localhost:5173/
 
 ---
 
@@ -442,22 +440,13 @@ CarbonTrack AI demonstrates that **grassroots climate action can be monetized, v
 | 🎓 **Institution** | Institude Management Research and Development  |
 | 📧 **Email** | pushprajgirase489@gmail.com|
 | 💼 **LinkedIn** | https://www.linkedin.com/in/pushpraj-girase/ |
-| 🐙 **GitHub** |  |
+| 🐙 **GitHub** | https://github.com/PushprajGirase/CarbonTrack-_AI.git |
 
 </div>
 
 ---
 
-### Contributing
 
-Contributions are welcome! Please:
-1. Fork the repository
-2. Create a feature branch (`git checkout -b feature/amazing-feature`)
-3. Commit your changes (`git commit -m 'Add amazing feature'`)
-4. Push to the branch (`git push origin feature/amazing-feature`)
-5. Open a Pull Request
-
----
 
 <div align="center">
 
